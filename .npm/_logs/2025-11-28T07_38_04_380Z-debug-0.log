@@ -1,0 +1,158 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/zera/pokidex/.npmrc
+5 silly config load:file:/home/zera/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm install @testing-library/dom@^10.4.0 @testing-library/jest-dom@^6.6.3 @testing-library/react@^16.1.0 @testing-library/user-event@^13.2.1 web-vitals@^2.1.0
+8 verbose argv "install" "--no-audit" "--save" "@testing-library/dom@^10.4.0" "@testing-library/jest-dom@^6.6.3" "@testing-library/react@^16.1.0" "@testing-library/user-event@^13.2.1" "web-vitals@^2.1.0"
+9 verbose logfile logs-max:10 dir:/home/zera/.npm/_logs/2025-11-28T07_38_04_380Z-
+10 verbose logfile /home/zera/.npm/_logs/2025-11-28T07_38_04_380Z-debug-0.log
+11 silly packumentCache heap:2103705600 maxSize:525926400 maxEntrySize:262963200
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @testing-library/dom@^10.4.0
+16 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fdom cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fdom 631ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fdom set size:1097496 disposed:false
+19 silly fetch manifest @testing-library/jest-dom@^6.6.3
+20 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fjest-dom cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fjest-dom 54ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fjest-dom set size:422105 disposed:false
+23 silly fetch manifest @testing-library/react@^16.1.0
+24 silly packumentCache full:https://registry.npmjs.org/@testing-library%2freact cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@testing-library%2freact 51ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/@testing-library%2freact set size:610461 disposed:false
+27 silly fetch manifest @types/react@^18.0.0 || ^19.0.0
+28 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@types%2freact 115ms (cache updated)
+30 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+31 silly fetch manifest @types/react-dom@^18.0.0 || ^19.0.0
+32 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 50ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:429026 disposed:false
+35 silly fetch manifest react@^19.2.0
+36 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/react 95ms (cache hit)
+38 silly packumentCache full:https://registry.npmjs.org/react set size:6287832 disposed:false
+39 silly fetch manifest react-dom@^19.2.0
+40 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/react-dom 133ms (cache hit)
+42 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8246867 disposed:false
+43 silly fetch manifest @testing-library/user-event@^13.2.1
+44 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fuser-event cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fuser-event 57ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fuser-event set size:853752 disposed:false
+47 silly fetch manifest web-vitals@^2.1.0
+48 silly packumentCache full:https://registry.npmjs.org/web-vitals cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/web-vitals 41ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/web-vitals set size:478277 disposed:false
+51 silly placeDep ROOT @testing-library/dom@10.4.1 OK for: pokidex@0.1.0 want: ^10.4.0
+52 silly placeDep ROOT @testing-library/jest-dom@6.9.1 OK for: pokidex@0.1.0 want: ^6.6.3
+53 silly placeDep ROOT @testing-library/react@16.3.0 OK for: pokidex@0.1.0 want: ^16.1.0
+54 silly placeDep ROOT @testing-library/user-event@13.5.0 OK for: pokidex@0.1.0 want: ^13.2.1
+55 silly placeDep ROOT web-vitals@2.1.4 OK for: pokidex@0.1.0 want: ^2.1.0
+56 silly fetch manifest @types/aria-query@^5.0.1
+57 silly packumentCache full:https://registry.npmjs.org/@types%2faria-query cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/@types%2faria-query 41ms (cache revalidated)
+59 silly packumentCache full:https://registry.npmjs.org/@types%2faria-query set size:21095 disposed:false
+60 silly fetch manifest aria-query@5.3.0
+61 silly packumentCache full:https://registry.npmjs.org/aria-query cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/aria-query 4ms (cache hit)
+63 silly packumentCache full:https://registry.npmjs.org/aria-query set size:98864 disposed:false
+64 silly fetch manifest dom-accessibility-api@^0.5.9
+65 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api cache-miss
+66 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api 35ms (cache updated)
+67 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api set size:undefined disposed:false
+68 silly fetch manifest lz-string@^1.5.0
+69 silly packumentCache full:https://registry.npmjs.org/lz-string cache-miss
+70 http fetch GET 200 https://registry.npmjs.org/lz-string 31ms (cache revalidated)
+71 silly packumentCache full:https://registry.npmjs.org/lz-string set size:16381 disposed:false
+72 silly fetch manifest @adobe/css-tools@^4.4.0
+73 silly packumentCache full:https://registry.npmjs.org/@adobe%2fcss-tools cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/@adobe%2fcss-tools 48ms (cache revalidated)
+75 silly packumentCache full:https://registry.npmjs.org/@adobe%2fcss-tools set size:89295 disposed:false
+76 silly fetch manifest css.escape@^1.5.1
+77 silly packumentCache full:https://registry.npmjs.org/css.escape cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/css.escape 29ms (cache revalidated)
+79 silly packumentCache full:https://registry.npmjs.org/css.escape set size:18160 disposed:false
+80 silly fetch manifest dom-accessibility-api@^0.6.3
+81 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api 6ms (cache hit)
+83 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api set size:175425 disposed:false
+84 silly fetch manifest redent@^3.0.0
+85 silly packumentCache full:https://registry.npmjs.org/redent cache-miss
+86 http fetch GET 200 https://registry.npmjs.org/redent 33ms (cache revalidated)
+87 silly packumentCache full:https://registry.npmjs.org/redent set size:10478 disposed:false
+88 silly placeDep ROOT @types/aria-query@5.0.4 OK for: @testing-library/dom@10.4.1 want: ^5.0.1
+89 silly placeDep node_modules/@testing-library/dom aria-query@5.3.0 OK for: @testing-library/dom@10.4.1 want: 5.3.0
+90 silly placeDep ROOT dom-accessibility-api@0.5.16 OK for: @testing-library/dom@10.4.1 want: ^0.5.9
+91 silly placeDep ROOT lz-string@1.5.0 OK for: @testing-library/dom@10.4.1 want: ^1.5.0
+92 silly fetch manifest dequal@^2.0.3
+93 silly packumentCache full:https://registry.npmjs.org/dequal cache-miss
+94 http fetch GET 200 https://registry.npmjs.org/dequal 37ms (cache revalidated)
+95 silly packumentCache full:https://registry.npmjs.org/dequal set size:24037 disposed:false
+96 silly placeDep ROOT @adobe/css-tools@4.4.4 OK for: @testing-library/jest-dom@6.9.1 want: ^4.4.0
+97 silly placeDep ROOT css.escape@1.5.1 OK for: @testing-library/jest-dom@6.9.1 want: ^1.5.1
+98 silly placeDep node_modules/@testing-library/jest-dom dom-accessibility-api@0.6.3 OK for: @testing-library/jest-dom@6.9.1 want: ^0.6.3
+99 silly placeDep ROOT redent@3.0.0 OK for: @testing-library/jest-dom@6.9.1 want: ^3.0.0
+100 silly fetch manifest indent-string@^4.0.0
+101 silly packumentCache full:https://registry.npmjs.org/indent-string cache-miss
+102 http fetch GET 200 https://registry.npmjs.org/indent-string 28ms (cache revalidated)
+103 silly packumentCache full:https://registry.npmjs.org/indent-string set size:28547 disposed:false
+104 silly fetch manifest strip-indent@^3.0.0
+105 silly packumentCache full:https://registry.npmjs.org/strip-indent cache-miss
+106 http fetch GET 200 https://registry.npmjs.org/strip-indent 31ms (cache revalidated)
+107 silly packumentCache full:https://registry.npmjs.org/strip-indent set size:21841 disposed:false
+108 silly fetch manifest typescript@^3.2.1 || ^4
+109 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+110 http fetch GET 200 https://registry.npmjs.org/typescript 224ms (cache hit)
+111 silly packumentCache full:https://registry.npmjs.org/typescript set size:14949163 disposed:false
+112 silly placeDep ROOT typescript@4.9.5 REPLACE for: react-scripts@5.0.1 want: ^3.2.1 || ^4
+113 silly placeDep ROOT indent-string@4.0.0 OK for: redent@3.0.0 want: ^4.0.0
+114 silly placeDep ROOT strip-indent@3.0.0 OK for: redent@3.0.0 want: ^3.0.0
+115 silly fetch manifest min-indent@^1.0.0
+116 silly packumentCache full:https://registry.npmjs.org/min-indent cache-miss
+117 http fetch GET 200 https://registry.npmjs.org/min-indent 45ms (cache revalidated)
+118 silly packumentCache full:https://registry.npmjs.org/min-indent set size:6021 disposed:false
+119 silly placeDep ROOT min-indent@1.0.1 OK for: strip-indent@3.0.0 want: ^1.0.0
+120 silly placeDep ROOT dequal@2.0.3 OK for: aria-query@5.3.0 want: ^2.0.3
+121 silly reify mark retired [
+121 silly reify   '/home/zera/pokidex/node_modules/typescript',
+121 silly reify   '/home/zera/pokidex/node_modules/.bin/tsc',
+121 silly reify   '/home/zera/pokidex/node_modules/.bin/tsserver'
+121 silly reify ]
+122 silly reify moves {
+122 silly reify   '/home/zera/pokidex/node_modules/typescript': '/home/zera/pokidex/node_modules/.typescript-9MtWfpho',
+122 silly reify   '/home/zera/pokidex/node_modules/.bin/tsc': '/home/zera/pokidex/node_modules/.bin/.tsc-ws2ntF4B',
+122 silly reify   '/home/zera/pokidex/node_modules/.bin/tsserver': '/home/zera/pokidex/node_modules/.bin/.tsserver-EutAo9eD'
+122 silly reify }
+123 verbose reify failed optional dependency /home/zera/pokidex/node_modules/fsevents
+124 silly reify mark deleted [ '/home/zera/pokidex/node_modules/fsevents' ]
+125 silly ADD node_modules/dequal
+126 silly ADD node_modules/min-indent
+127 silly ADD node_modules/strip-indent
+128 silly ADD node_modules/indent-string
+129 silly ADD node_modules/redent
+130 silly ADD node_modules/css.escape
+131 silly ADD node_modules/@adobe/css-tools
+132 silly ADD node_modules/lz-string
+133 silly ADD node_modules/dom-accessibility-api
+134 silly ADD node_modules/@types/aria-query
+135 silly ADD node_modules/web-vitals
+136 silly ADD node_modules/@testing-library/user-event
+137 silly ADD node_modules/@testing-library/react
+138 silly ADD node_modules/@testing-library/jest-dom
+139 silly ADD node_modules/@testing-library/jest-dom/node_modules/dom-accessibility-api
+140 silly ADD node_modules/@testing-library/dom
+141 silly ADD node_modules/@testing-library/dom/node_modules/aria-query
+142 silly ADD
+143 silly CHANGE node_modules/typescript
+144 verbose cwd /home/zera/pokidex
+145 verbose os Linux 6.8.0-87-generic
+146 verbose node v18.20.8
+147 verbose npm  v10.8.2
+148 verbose exit 0
+149 info ok

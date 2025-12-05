@@ -1,0 +1,19 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/zera/pokidex/.npmrc
+5 silly config load:file:/home/zera/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm config list
+8 verbose argv "config" "list"
+9 verbose logfile logs-max:10 dir:/home/zera/.npm/_logs/2025-11-28T07_36_45_207Z-
+10 verbose logfile /home/zera/.npm/_logs/2025-11-28T07_36_45_207Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd /home/zera/pokidex
+14 verbose os Linux 6.8.0-87-generic
+15 verbose node v18.20.8
+16 verbose npm  v10.8.2
+17 verbose exit 0
+18 info ok

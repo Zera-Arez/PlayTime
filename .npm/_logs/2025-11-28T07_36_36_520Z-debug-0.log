@@ -1,0 +1,139 @@
+0 verbose cli /usr/bin/node /usr/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/zera/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm exec create-react-app pokidex
+7 verbose argv "exec" "--" "create-react-app" "pokidex"
+8 verbose logfile logs-max:10 dir:/home/zera/.npm/_logs/2025-11-28T07_36_36_520Z-
+9 verbose logfile /home/zera/.npm/_logs/2025-11-28T07_36_36_520Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 silly packumentCache heap:2103705600 maxSize:525926400 maxEntrySize:262963200
+12 silly logfile done cleaning log files
+13 http fetch GET 200 https://registry.npmjs.org/npm 166ms
+14 http fetch GET 200 https://registry.npmjs.org/create-react-app 160ms (cache revalidated)
+15 silly packumentCache heap:2103705600 maxSize:525926400 maxEntrySize:262963200
+16 silly packumentCache heap:2103705600 maxSize:525926400 maxEntrySize:262963200
+17 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules/create-react-app
+18 silly idealTree buildDeps
+19 silly fetch manifest create-react-app@5.1.0
+20 silly packumentCache full:https://registry.npmjs.org/create-react-app cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/create-react-app 68ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/create-react-app set size:253358 disposed:false
+23 silly placeDep ROOT create-react-app@5.1.0 REPLACE for:  want: 5.1.0
+24 silly reify moves {}
+25 silly audit bulk request {
+25 silly audit   'ansi-styles': [ '4.3.0' ],
+25 silly audit   'balanced-match': [ '1.0.2' ],
+25 silly audit   'block-stream': [ '0.0.9' ],
+25 silly audit   'brace-expansion': [ '1.1.12' ],
+25 silly audit   'buffer-from': [ '0.1.2' ],
+25 silly audit   builtins: [ '1.0.3' ],
+25 silly audit   chalk: [ '4.1.2' ],
+25 silly audit   'color-convert': [ '2.0.1' ],
+25 silly audit   'color-name': [ '1.1.4' ],
+25 silly audit   commander: [ '4.1.1' ],
+25 silly audit   'concat-map': [ '0.0.1' ],
+25 silly audit   'core-util-is': [ '1.0.3' ],
+25 silly audit   'cross-spawn': [ '7.0.6' ],
+25 silly audit   debug: [ '2.6.9' ],
+25 silly audit   duplexer2: [ '0.0.2' ],
+25 silly audit   envinfo: [ '7.20.0' ],
+25 silly audit   'fs-extra': [ '10.1.0' ],
+25 silly audit   'fs.realpath': [ '1.0.0' ],
+25 silly audit   fstream: [ '1.0.12' ],
+25 silly audit   'fstream-ignore': [ '1.0.5' ],
+25 silly audit   glob: [ '7.2.3' ],
+25 silly audit   'graceful-fs': [ '4.2.11' ],
+25 silly audit   'has-flag': [ '4.0.0' ],
+25 silly audit   hyperquest: [ '2.1.3' ],
+25 silly audit   inflight: [ '1.0.6' ],
+25 silly audit   inherits: [ '2.0.4' ],
+25 silly audit   isarray: [ '0.0.1', '1.0.0' ],
+25 silly audit   isexe: [ '2.0.0' ],
+25 silly audit   jsonfile: [ '6.2.0' ],
+25 silly audit   kleur: [ '3.0.3' ],
+25 silly audit   minimatch: [ '3.1.2' ],
+25 silly audit   minimist: [ '1.2.8' ],
+25 silly audit   mkdirp: [ '0.5.6' ],
+25 silly audit   ms: [ '2.0.0' ],
+25 silly audit   once: [ '1.4.0' ],
+25 silly audit   'path-is-absolute': [ '1.0.1' ],
+25 silly audit   'path-key': [ '3.1.1' ],
+25 silly audit   'process-nextick-args': [ '2.0.1' ],
+25 silly audit   prompts: [ '2.4.2' ],
+25 silly audit   'readable-stream': [ '1.1.14', '2.3.8', '1.0.34' ],
+25 silly audit   rimraf: [ '2.7.1' ],
+25 silly audit   'safe-buffer': [ '5.1.2' ],
+25 silly audit   semver: [ '7.7.3' ],
+25 silly audit   'shebang-command': [ '2.0.0' ],
+25 silly audit   'shebang-regex': [ '3.0.0' ],
+25 silly audit   sisteransi: [ '1.0.5' ],
+25 silly audit   string_decoder: [ '0.10.31', '1.1.1' ],
+25 silly audit   'supports-color': [ '7.2.0' ],
+25 silly audit   tar: [ '2.2.2' ],
+25 silly audit   'tar-pack': [ '3.4.1' ],
+25 silly audit   through2: [ '0.6.5' ],
+25 silly audit   tmp: [ '0.2.5' ],
+25 silly audit   'uid-number': [ '0.0.6' ],
+25 silly audit   universalify: [ '2.0.1' ],
+25 silly audit   'util-deprecate': [ '1.0.2' ],
+25 silly audit   'validate-npm-package-name': [ '3.0.0' ],
+25 silly audit   which: [ '2.0.2' ],
+25 silly audit   wrappy: [ '1.0.2' ],
+25 silly audit   xtend: [ '4.0.2' ],
+25 silly audit   'create-react-app': [ '5.1.0' ]
+25 silly audit }
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 220ms
+27 silly audit report {
+27 silly audit report   tar: [
+27 silly audit report     {
+27 silly audit report       id: 1089685,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-3jfq-g458-7qm9',
+27 silly audit report       title: 'Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<3.2.2',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1095117,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-5955-9wpr-37jh',
+27 silly audit report       title: 'Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization',
+27 silly audit report       severity: 'high',
+27 silly audit report       vulnerable_versions: '<4.4.18',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     },
+27 silly audit report     {
+27 silly audit report       id: 1097493,
+27 silly audit report       url: 'https://github.com/advisories/GHSA-f5x3-32g6-xq36',
+27 silly audit report       title: 'Denial of service while parsing a tar file due to lack of folders count validation',
+27 silly audit report       severity: 'moderate',
+27 silly audit report       vulnerable_versions: '<6.2.1',
+27 silly audit report       cwe: [Array],
+27 silly audit report       cvss: [Object]
+27 silly audit report     }
+27 silly audit report   ]
+27 silly audit report }
+28 silly packumentCache corgi:https://registry.npmjs.org/tar cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/tar 47ms (cache revalidated)
+30 silly packumentCache corgi:https://registry.npmjs.org/tar set size:160112 disposed:false
+31 silly packumentCache corgi:https://registry.npmjs.org/tar-pack cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/tar-pack 621ms (cache revalidated)
+33 silly packumentCache corgi:https://registry.npmjs.org/tar-pack set size:9421 disposed:false
+34 silly packumentCache corgi:https://registry.npmjs.org/create-react-app cache-miss
+35 http fetch GET 200 https://registry.npmjs.org/create-react-app 6ms (cache hit)
+36 silly packumentCache corgi:https://registry.npmjs.org/create-react-app set size:137779 disposed:false
+37 verbose cwd /home/zera
+38 verbose os Linux 6.8.0-87-generic
+39 verbose node v18.20.8
+40 verbose npm  v10.8.2
+41 notice
+41 notice New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.6.4[39m
+41 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.6.4[39m
+41 notice To update run: [4mnpm install -g npm@11.6.4[24m
+41 notice  { force: true, [Symbol(proc-log.meta)]: true }
+42 verbose exit 0
+43 info ok
